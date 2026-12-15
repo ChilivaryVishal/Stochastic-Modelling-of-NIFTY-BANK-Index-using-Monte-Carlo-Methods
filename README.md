@@ -12,15 +12,15 @@
 
 | GBM 40 Price paths | GBM 2000 Price paths |
 | :---: | :---: |
-| ![40 paths](images/Monte_Carlo_GBM_Chart_40_Price_Paths.svg) | ![2000 paths](images/Monte_Carlo_GBM_2000_Paths.svg) |
+| ![40 paths](images/Monte_Carlo_GBM_Chart_40_Price_Paths.png) | ![2000 paths](images/Monte_Carlo_GBM_2000_Paths.png) |
 
 | Bootstrap 40 Price paths | Bootstrap 2000 Price paths |
 | :---: | :---: |
-| ![40 paths](images/Bootstrap_Simulation_Chart.svg) | ![2000 paths](images/Bootstrap_Simulation_2000_Paths.svg) |
+| ![40 paths](images/Bootstrap_Simulation_Chart.png) | ![2000 paths](images/Bootstrap_Simulation_2000_Paths.png) |
 
 | GBM Confidence Bands | Bootstrap Confidence Bands |
 | :---: | :---: |
-| ![GBM](images/Monte_Carlo_GBM_Confidence_Bands.svg) | ![Bootstrap](images/Bootstrap_Simulation_Confidence_Bands.svg) |
+| ![GBM](images/Monte_Carlo_GBM_Confidence_Bands.png) | ![Bootstrap](images/Bootstrap_Simulation_Confidence_Bands.png) |
 
 ## Overview
 
