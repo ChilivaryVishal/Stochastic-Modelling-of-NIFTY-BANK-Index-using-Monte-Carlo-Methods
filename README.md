@@ -12,7 +12,7 @@
 
 | GBM 40 Price paths | GBM 2000 Price paths |
 | :---: | :---: |
-| ![40 paths](images/Monte_Carlo_GBM_Chart_40_Price_Paths.png) | ![2000 paths](images/Monte_Carlo_GBM_2000_Paths.png) |
+| ![40 paths](images/Monte_Carlo_GBM_Chart.png) | ![2000 paths](images/Monte_Carlo_GBM_2000_Paths.png) |
 
 | Bootstrap 40 Price paths | Bootstrap 2000 Price paths |
 | :---: | :---: |
